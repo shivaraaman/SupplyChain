@@ -1,6 +1,6 @@
 pragma solidity >=0.8.10 <0.8.21;
 
-import "./erc20interface.sol";
+import "./erc20Interface.sol";
 
 contract ERC20Token is ERC20Interface {
     uint256 constant private MAX_UINT256 = type(uint256).max;
@@ -71,4 +71,3 @@ contract ERC20Token is ERC20Interface {
         return allowed[_owner][_spender];
     }
 }
-f
